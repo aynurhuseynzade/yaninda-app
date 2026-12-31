@@ -20,7 +20,9 @@ In early conversations with 9 people, the main worry was trust: how do you let a
 
 ## Run it
 
-Download the repository and open `index.html` in a browser. There is nothing to install.
+**[Open the live prototype](https://aynurhuseynzade.github.io/yaninda-app/)**
+
+Or download the repository and open `index.html` in a browser. There is nothing to install.
 
 ## How it was made
 
